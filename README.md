@@ -1,4 +1,4 @@
-# Enterprise HR Platform
+# HR Platform
 
 A modular microservices-based Human Resources (HR) platform built with **Java 21**, **Spring Boot**, **Maven**, and **MySQL**.
 
