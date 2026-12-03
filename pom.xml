@@ -6,12 +6,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.hr</groupId>
-    <artifactId>enterprise-hr-platform</artifactId>
+    <artifactId>hr-platform</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>Enterprise HR Platform</name>
-    <description>Parent Maven project for Enterprise HR microservices</description>
+    <name>HR Platform</name>
+    <description>Maven project for HR microservices</description>
 
     <modules>
         <module>services/employee-service</module>
